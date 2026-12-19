@@ -16,15 +16,13 @@ For detailed information on the underlying REST API, endpoints, and authenticati
 
 ## Installation
 
-```bash
-gem install letit
-```
-
-Or in your `Gemfile`:
+In your `Gemfile`:
 
 ```ruby
-gem "letit"
+gem "letit", git: "https://github.com/Businnect/letit_ruby.git"
 ```
+
+Then run `bundle install`.
 
 ## Quick Start
 
